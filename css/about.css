@@ -1,0 +1,65 @@
+/* ===========================
+   ABOUT
+=========================== */
+
+#about{
+    padding:100px 10%;
+}
+
+.about-container{
+    max-width:1100px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-title h4{
+    color:#38BDF8;
+    font-size:22px;
+}
+
+.section-title h2{
+    font-size:42px;
+    margin-top:10px;
+}
+
+.about-text{
+    max-width:850px;
+    margin:0 auto;
+    text-align:center;
+    color:#CBD5E1;
+    line-height:32px;
+    font-size:18px;
+}
+
+.about-cards{
+    display:flex;
+    gap:25px;
+    margin-top:50px;
+}
+
+.card{
+    flex:1;
+    background:#1E293B;
+    padding:30px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border:2px solid #38BDF8;
+}
+
+.card h3{
+    color:#38BDF8;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#CBD5E1;
+    line-height:28px;
+}

@@ -1,0 +1,95 @@
+/* ===========================
+   PROJECTS
+=========================== */
+
+#projects{
+    padding:100px 10%;
+}
+
+.projects-container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    margin-top:50px;
+}
+
+.project-card{
+
+    background:#1E293B;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.project-card img{
+
+    width:100%;
+    height:220px;
+    object-fit:cover;
+
+}
+
+.project-content{
+
+    padding:25px;
+
+}
+
+.project-content h3{
+
+    margin-bottom:15px;
+
+}
+
+.project-content p{
+
+    color:#CBD5E1;
+    line-height:28px;
+
+}
+
+.project-buttons{
+
+    display:flex;
+    gap:15px;
+    margin-top:25px;
+
+}
+
+.project-btn{
+
+    flex:1;
+    text-align:center;
+    text-decoration:none;
+    background:#38BDF8;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    transition:.3s;
+
+}
+
+.project-btn.live{
+
+    background:transparent;
+    border:2px solid #38BDF8;
+
+}
+
+.project-btn:hover{
+
+    transform:translateY(-3px);
+
+}
